@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- # CONFIGURACIÓN BÁSICA Y METADATOS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Observatorio de los Derechos de la Niñez</title>
+    
+    <!-- # ESTILOS EXTERNOS (BOOTSTRAP, FUENTES E ICONOS) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="icon" href="favicon_io/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- # ESTILOS PERSONALIZADOS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- # BARRA DE NAVEGACIÓN (NAVBAR) -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <!-- # LOGO / BRANDING -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="fa-solid fa-scale-balanced me-2 text-blue-light animate-pulse"></i>
+                <span>ODN <span class="fw-light fs-6">| Observatorio de la Niñez</span></span>
+            </a>
+            <!-- # BOTÓN MENÚ MÓVIL -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- # ENLACES DE NAVEGACIÓN -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase fs-7 fw-medium">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#marco-legal">Marco Legal</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#derechos">Derechos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="actualidad.html">Actualidad</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#publicaciones">Publicaciones</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-action-nav ms-lg-3 px-3 text-white mt-2 mt-lg-0" href="#contacto"><i class="fa-solid fa-shield-halved me-1"></i> Reportes</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- # SECCIÓN PRINCIPAL (HERO SECTION) -->
+    <header id="inicio" class="hero-section">
+        <div class="container text-center text-lg-start">
+            <div class="row align-items-center g-5">
+                <!-- # TEXTO E INTRODUCCIÓN -->
+                <div class="col-lg-7 text-reveal">
+                    <span class="badge bg-blue-light mb-3 text-uppercase tracking-wider px-3 py-2 fw-semibold">Derecho Internacional Público</span>
+                    <h1 class="display-4 fw-bold mb-3 tracking-tight">Garantizando el desarrollo, protección y dignidad de la infancia</h1>
+                    <p class="lead text-white-50 mb-4">Un espacio de análisis jurídico, monitoreo técnico y evaluación de políticas públicas orientadas a la protección integral de los derechos de niños, niñas y adolescentes a nivel global.</p>
+                    <div class="d-sm-flex justify-content-center justify-content-lg-start gap-3">
+                        <a href="#marco-legal" class="btn btn-primary-custom btn-lg mb-3 mb-sm-0 shadow-sm"><i class="fa-solid fa-book shadow-icon"></i> Marco Jurídico</a>
+                        <a href="#publicaciones" class="btn btn-outline-light btn-lg mb-3 mb-sm-0"><i class="fa-regular fa-file-pdf shadow-icon"></i> Informes Globales</a>
+                    </div>
+                </div>
+                <!-- # IMAGEN Y TARJETA FLOTANTE -->
+                <div class="col-lg-5 d-none d-lg-block position-relative img-hero-wrapper">
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=600&auto=format&fit=crop" alt="Niños en entorno educativo" class="img-fluid rounded-4 shadow-lg border border-secondary border-opacity-25 img-hero animate-float">
+                    <div class="hero-floating-card shadow-lg rounded-3 p-3 bg-white border">
+                        <i class="fa-solid fa-circle-check text-success fs-4 mb-2"></i>
+                        <h6 class="fw-bold mb-0 text-dark">Agenda 2026 Vigente</h6>
+                        <small class="text-muted">Monitoreo técnico en tiempo real</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- # SECCIÓN DE MÉTRICAS / ESTADÍSTICAS -->
+    <section class="metrics-section py-5">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <!-- # MÉTRICA 1 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="metric-card p-3">
+                        <i class="fa-solid fa-globe text-blue-light mb-2 fs-2"></i>
+                        <h2 class="display-6 fw-bold text-primary-custom mb-1">196</h2>
+                        <p class="text-muted text-uppercase small fw-semibold mb-0">Estados Ratificantes</p>
+                    </div>
+                </div>
+                <!-- # MÉTRICA 2 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="metric-card p-3">
+                        <i class="fa-solid fa-gavel text-blue-light mb-2 fs-2"></i>
+                        <h2 class="display-6 fw-bold text-primary-custom mb-1">54</h2>
+                        <p class="text-muted text-uppercase small fw-semibold mb-0">Artículos Tutelares</p>
+                    </div>
+                </div>
+                <!-- # MÉTRICA 3 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="metric-card p-3">
+                        <i class="fa-solid fa-user-shield text-blue-light mb-2 fs-2"></i>
+                        <h2 class="display-6 fw-bold text-primary-custom mb-1">4</h2>
+                        <p class="text-muted text-uppercase small fw-semibold mb-0">Principios Rectores</p>
+                    </div>
+                </div>
+                <!-- # MÉTRICA 4 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="metric-card p-3">
+                        <i class="fa-solid fa-square-poll-vertical text-blue-light mb-2 fs-2"></i>
+                        <h2 class="display-6 fw-bold text-primary-custom mb-1">100%</h2>
+                        <p class="text-muted text-uppercase small fw-semibold mb-0">Informes de Cumplimiento</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- # SECCIÓN: MARCO LEGAL (PRINCIPIOS DE LA CDN) -->
+    <section id="marco-legal" class="container my-5 py-5">
+        <!-- # ENCABEZADO DE SECCIÓN -->
+        <div class="text-center max-w-xl mx-auto mb-5">
+            <span class="text-uppercase text-primary font-weight-bold tracking-wider small bg-light px-3 py-1 rounded">Tratados Internacionales</span>
+            <h2 class="fw-bold text-primary-custom mt-2">Principios Fundamentales de la CDN</h2>
+            <p class="text-muted">La Convención de los Derechos del Niño (1989) establece normas internacionales vinculantes obligatorias para los Estados signatarios.</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- # TARJETA: PRINCIPIO 1 -->
+            <div class="col-xl-3 col-md-6">
+                <div class="card h-100 border-0 card-legal shadow-sm overflow-hidden">
+                    <div class="position-relative overflow-hidden card-img-container">
+                        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?q=80&w=400&auto=format&fit=crop" class="card-img-top" alt="Igualdad e inclusión">
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="icon-circle mb-3 bg-light"><i class="fa-solid fa-users text-primary"></i></div>
+                        <h5 class="fw-bold text-primary-custom mb-2">1. No Discriminación</h5>
+                        <p class="card-text text-muted small mb-0">Todos los menores gozan de idénticas prerrogativas legales sin distinción de etnia, género, idioma, estatus socioeconómico o procedencia.</p>
+                        <div class="extra-info">
+                            <p class="small text-muted pt-3 border-top mt-3 mb-0">Este principio exige que las instituciones estatales diseñen mecanismos de auditoría para identificar y mitigar barreras de acceso en sectores rurales de vulnerabilidad crítica.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- # TARJETA: PRINCIPIO 2 -->
+            <div class="col-xl-3 col-md-6">
+                <div class="card h-100 border-0 card-legal shadow-sm overflow-hidden">
+                    <div class="position-relative overflow-hidden card-img-container">
+                        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=400&auto=format&fit=crop" class="card-img-top" alt="Interés Superior">
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="icon-circle mb-3 bg-light"><i class="fa-solid fa-scale-balanced text-primary"></i></div>
+                        <h5 class="fw-bold text-primary-custom mb-2">2. Interés Superior</h5>
+                        <p class="card-text text-muted small mb-0">Cualquier medida legislativa, judicial o ejecutiva dictada por el Estado debe priorizar la solución jurídica que maximice el bienestar del menor.</p>
+                        <div class="extra-info">
+                            <p class="small text-muted pt-3 border-top mt-3 mb-0">Aplica como una norma de procedimiento estricta; cada fallo o resolución administrativa debe incluir un dictamen técnico motivado que evalúe el impacto directo en el infante.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- # TARJETA: PRINCIPIO 3 -->
+            <div class="col-xl-3 col-md-6">
+                <div class="card h-100 border-0 card-legal shadow-sm overflow-hidden">
+                    <div class="position-relative overflow-hidden card-img-container">
+                        <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?q=80&w=400&auto=format&fit=crop" class="card-img-top" alt="Desarrollo y Vida">
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="icon-circle mb-3 bg-light"><i class="fa-solid fa-heart-pulse text-primary"></i></div>
+                        <h5 class="fw-bold text-primary-custom mb-2">3. Supervivencia y Vida</h5>
+                        <p class="card-text text-muted small mb-0">Obligatoriedad gubernamental de estructurar infraestructuras óptimas sanitarias, alimentarias y habitacionales para un desarrollo integral.</p>
+                        <div class="extra-info">
+                            <p class="small text-muted pt-3 border-top mt-3 mb-0">Vincula los presupuestos nacionales a la inversión social obligatoria en redes de agua potable, calendarios de vacunación universal y subsidios de nutrición de primera infancia.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- # TARJETA: PRINCIPIO 4 -->
+            <div class="col-xl-3 col-md-6">
+                <div class="card h-100 border-0 card-legal shadow-sm overflow-hidden">
+                    <div class="position-relative overflow-hidden card-img-container">
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=400&auto=format&fit=crop" class="card-img-top" alt="Participación">
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="icon-circle mb-3 bg-light"><i class="fa-solid fa-comments text-primary"></i></div>
+                        <h5 class="fw-bold text-primary-custom mb-2">4. Participación Social</h5>
+                        <p class="card-text text-muted small mb-0">Derecho inalienable de los menores a expresar su juicio en procesos judiciales o administrativos que incidan de forma directa en su futuro.</p>
+                        <div class="extra-info">
+                            <p class="small text-muted pt-3 border-top mt-3 mb-0">Garantiza espacios de representation formal, consejos consultivos juveniles y metodologías adaptadas a la edad cronológica para la rendición de testimonios judiciales sin revictimización.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- # SECCIÓN: GARANTÍAS UNIVERSALES (DERECHOS FUNDAMENTALES) -->
+    <section id="derechos" class="container my-5 py-5 border-top border-bottom">
+        <!-- # ENCABEZADO DE SECCIÓN -->
+        <div class="text-center max-w-xl mx-auto mb-5">
+            <span class="badge bg-primary text-uppercase tracking-wider mb-2 px-3 py-2 small rounded-1">Garantías Universales</span>
+            <h2 class="fw-bold text-primary-custom">Derechos Fundamentales de la Niñez</h2>
+            <p class="text-muted">Pilares esenciales consagrados a nivel internacional y nacional para asegurar el desarrollo integral, digno y seguro de cada niño y adolescente en Honduras.</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- # DERECHO: IDENTIDAD -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 p-4 shadow-sm card-legal text-center position-relative overflow-hidden bg-white">
+                    <div class="icon-circle bg-primary-subtle text-primary mx-auto mb-3">
+                        <i class="fa-solid fa-cake-candles fs-4"></i>
+                    </div>
+                    <h5 class="fw-bold text-primary-custom mb-2">Derecho a la Identidad</h5>
+                    <p class="card-text text-muted small mb-0">Todo menor tiene derecho desde su nacimiento a un nombre, una nacionalidad y a ser inscrito de forma gratuita en el registro civil.</p>
+                </div>
+            </div>
+
+            <!-- # DERECHO: EDUCACIÓN -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 p-4 shadow-sm card-legal text-center position-relative overflow-hidden bg-white">
+                    <div class="icon-circle bg-success-subtle text-success mx-auto mb-3">
+                        <i class="fa-solid fa-graduation-cap fs-4"></i>
+                    </div>
+                    <h5 class="fw-bold text-primary-custom mb-2">Derecho a la Educación</h5>
+                    <p class="card-text text-muted small mb-0">Acceso garantizado a una enseñanza de calidad, gratuita y obligatoria que potencie sus capacidades y valores.</p>
+                </div>
+            </div>
+
+            <!-- # DERECHO: SALUD -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 p-4 shadow-sm card-legal text-center position-relative overflow-hidden bg-white">
+                    <div class="icon-circle bg-danger-subtle text-danger mx-auto mb-3">
+                        <i class="fa-solid fa-heart-pulse fs-4"></i>
+                    </div>
+                    <h5 class="fw-bold text-primary-custom mb-2">Derecho a la Salud</h5>
+                    <p class="card-text text-muted small mb-0">Garantía de recibir atención médica oportuna, servicios de inmunización, nutrición adecuada y un entorno sano.</p>
+                </div>
+            </div>
+
+            <!-- # DERECHO: PROTECCIÓN -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 p-4 shadow-sm card-legal text-center position-relative overflow-hidden bg-white">
+                    <div class="icon-circle bg-warning-subtle text-warning-custom mx-auto mb-3">
+                        <i class="fa-solid fa-shield-halved fs-4"></i>
+                    </div>
+                    <h5 class="fw-bold text-primary-custom mb-2">Derecho a la Protección</h5>
+                    <p class="card-text text-muted small mb-0">Salvaguarda absoluta contra cualquier forma de abandono, crueldad, explotación laboral o discriminación.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- # SECCIÓN: PUBLICACIONES / DOCUMENTOS JURÍDICOS -->
+    <section id="publicaciones" class="bg-light py-5">
+        <div class="container py-3">
+            <!-- # ENCABEZADO DE SECCIÓN -->
+            <div class="text-center max-w-xl mx-auto mb-5">
+                <h2 class="fw-bold text-primary-custom">Documentos de Doctrina Jurídica</h2>
+                <p class="text-muted">Descarga de informes estadísticos, investigaciones analíticas y recopilaciones de derecho comparado estructuradas por nuestro comité técnico.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- # DOCUMENTO 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm doc-card">
+                        <div class="card-body p-4 position-relative">
+                            <div class="doc-icon-wrapper mb-3"><i class="fa-solid fa-file-invoice-dollar text-primary fs-3"></i></div>
+                            <span class="text-muted small fw-bold text-uppercase d-block mb-1">Informe Presupuestario</span>
+                            <h5 class="fw-bold text-primary-custom">Inversión Pública en la Infancia</h5>
+                            <p class="text-muted small">Análisis comparativo de la distribución del gasto fiscal de los Estados de la región durante el periodo macroeconómico fiscal previo.</p>
+                            <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center">
+                                <span class="small text-muted fw-medium">HTML</span>
+                                <a href="inversion-publica.html" target="_blank" class="btn btn-sm btn-link text-decoration-none p-0 fw-bold d-flex align-items-center gap-1">Ver Documentos <i class="fa-regular fa-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- # DOCUMENTO 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm doc-card">
+                        <div class="card-body p-4 position-relative">
+                            <div class="doc-icon-wrapper mb-3"><i class="fa-solid fa-scale-unbalanced-flip text-primary fs-3"></i></div>
+                            <span class="text-muted small fw-bold text-uppercase d-block mb-1">Jurisprudencia</span>
+                            <h5 class="fw-bold text-primary-custom">Garantismo en Sedes Judiciales</h5>
+                            <p class="text-muted small">Recopilación de sentencias hito emitidas por tribunales constitucionales sobre la restitution de derechos vulnerados.</p>
+                            <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center">
+                                <span class="small text-muted fw-medium">HTML</span>
+                                <a href="garantismo-judicial.html" target="_blank" class="btn btn-sm btn-link text-decoration-none p-0 fw-bold d-flex align-items-center gap-1">Ver Documentos <i class="fa-regular fa-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- # DOCUMENTO 3 -->
+                <div class="col-lg-4 col-md-12">
+                    <div class="card h-100 border-0 shadow-sm doc-card">
+                        <div class="card-body p-4 position-relative">
+                            <div class="doc-icon-wrapper mb-3"><i class="fa-solid fa-passport text-primary fs-3"></i></div>
+                            <span class="text-muted small fw-bold text-uppercase d-block mb-1">Derecho Internacional</span>
+                            <h5 class="fw-bold text-primary-custom">Protección en Contextos de Migración</h5>
+                            <p class="text-muted small">Protocolos técnicos requeridos para la correcta acogida de menores no acompañados en fronteras y zonas aduaneras internacionales.</p>
+                            <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center">
+                                <span class="small text-muted fw-medium">HTML</span>
+                                <a href="proteccion-migracion.html" target="_blank" class="btn btn-sm btn-link text-decoration-none p-0 fw-bold d-flex align-items-center gap-1">Ver Documentos <i class="fa-regular fa-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- # SECCIÓN: FORMULARIO DE CONTACTO INSTITUCIONAL -->
+    <section id="contacto" class="container my-5 py-5">
+        <div class="row g-5 align-items-center">
+            <!-- # INFORMACIÓN DE CONTACTO -->
+            <div class="col-lg-5">
+                <span class="text-uppercase text-danger small fw-bold tracking-wider"><i class="fa-solid fa-circle-exclamation me-1 animate-pulse"></i> Canales Oficiales</span>
+                <h2 class="fw-bold text-primary-custom mt-2 mb-3">Contacto Institucional y Reportes</h2>
+                <p class="text-muted mb-4">Si pertenece a una organización del tercer sector, entidad judicial, delegación diplomática o requiere emitir una consulta o reporte técnico de carácter urgente, utilice esta ventanilla segura.</p>
+                <div class="d-flex align-items-start mb-3">
+                    <div class="contact-icon bg-light me-3"><i class="fa-solid fa-building-columns text-primary"></i></div>
+                    <div>
+                        <p class="mb-0 fw-bold text-dark">Sede Central Jurídica</p>
+                        <p class="text-muted small mb-0">Complejo Judicial Internacional, Piso 9.</p>
+                    </div>
+                </div>
+                <div class="d-flex align-items-start">
+                    <div class="contact-icon bg-light me-3"><i class="fa-solid fa-envelope-open-text text-primary"></i></div>
+                    <div>
+                        <p class="mb-0 fw-bold text-dark">Mesa de Entradas Digital</p>
+                        <p class="text-muted small mb-0">legal@observatorioninez.org</p>
+                    </div>
+                </div>
+            </div>
+            <!-- # INTERFAZ DEL FORMULARIO -->
+            <div class="col-lg-7">
+                <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm border contact-form-container">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="name" class="form-label small fw-semibold">Nombre Completo o Entidad</label>
+                                <input type="text" class="form-control" id="name" placeholder="Ej. Fundación Alfa" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label small fw-semibold">Correo Electrónico Oficial</label>
+                                <input type="email" class="form-control" id="email" placeholder="nombre@organizacion.org" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="subject" class="form-label small fw-semibold">Tipo de Solicitud</label>
+                                <select class="form-select" id="subject">
+                                    <option>Cooperación de Investigación Académica</option>
+                                    <option>Remisión de Datos de Vulneración Crítica</option>
+                                    <option>Solicitud de Información Legal Pública</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label small fw-semibold">Cuerpo de la Solicitud / Hechos Técnicos</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="Escriba los hechos de manera estructurada y formal..." required></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-primary-custom w-100 py-2.5 fw-semibold shadow-sm">Remitir Documentación a Mesa de Entrada</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- # PIE DE PÁGINA (FOOTER) -->
+    <footer class="footer-custom text-light py-5 border-top">
+        <div class="container">
+            <div class="row g-4 text-center text-md-start mb-4">
+                <!-- # COLUMNA COMPAÑÍA / ENTIDAD -->
+                <div class="col-md-6">
+                    <h5 class="fw-bold text-white mb-3">Observatorio de los Derechos de la Niñez</h5>
+                    <p class="small text-white-50 max-w-xl">Organismo técnico de recopilación jurisprudencial, análisis de datos presupuestarios y promoción de la Convención de 1989 de las Naciones Unidas.</p>
+                </div>
+                <!-- # COLUMNA ENLACES RÁPIDOS -->
+                <div class="col-md-6 text-md-end">
+                    <h6 class="fw-bold text-white mb-3">Enlaces Editoriales</h6>
+                    <a href="estatutos.html" class="text-white-50 text-decoration-none small me-3 footer-link">Estatutos</a>
+                    <a href="glosario.html" class="text-white-50 text-decoration-none small me-3 footer-link">Glosario Legal</a>
+                    <a href="transparencia.html" class="text-white-50 text-decoration-none small footer-link">Transparencia</a>
+                </div>
+            </div>
+            <hr class="border-secondary border-opacity-50">
+            <!-- # COPYRIGHT Y REDES SOCIALES -->
+            <div class="d-md-flex justify-content-between align-items-center text-center pt-2">
+                <p class="small text-white-50 mb-0">&copy; 2026 Observatorio de los Derechos de la Niñez. Documentación jurídica de acceso público y académico.</p>
+                <div class="mt-3 mt-md-0">
+                    <a href="#" class="text-white-50 me-3"><i class="fa-brands fa-linkedin fs-5 footer-icon-hover"></i></a>
+                    <a href="#" class="text-white-50"><i class="fa-brands fa-twitter fs-5 footer-icon-hover"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- # VENTANAS MODALES (POPUPS) -->
+
+    <!-- # MODAL 1: INTELIGERNCIA ARTIFICIAL -->
+    <div class="modal fade" id="modalNoticia1" tabindex="-1" aria-labelledby="modalNoticia1Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content border-0 shadow-lg rounded-4">
+                <div class="modal-header bg-dark text-white p-4" style="background-color: #0f2240 !important;">
+                    <div>
+                        <span class="badge bg-primary text-uppercase tracking-wider mb-2">Dictamen Jurídico - Mayo 2026</span>
+                        <h5 class="modal-title fw-bold" id="modalNoticia1Label">Desafíos de los Derechos Infantiles en Entornos de Inteligencia Artificial</h5>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4 p-md-5">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800" class="img-fluid rounded-3 mb-4 shadow-sm w-100 obj-cover-modal" alt="Seguridad digital extensa">
+                    
+                    <h5 class="fw-bold text-primary-custom mb-3">1. Antecedentes y Contexto Legal</h5>
+                    <p class="text-muted">El despliegue masivo de sistemas de Inteligencia Artificial (IA) generativa y predictiva durante el primer trimestre de 2026 ha modificado drásticamente la interacción de los menores de edad con las plataformas digitales. Las normativas tradicionales muestran ventanas de vulnerabilidad ante la recopilación automatizada de patrones conductuales y biométricos.</p>
+                    
+                    <!-- # TABLA INTERNA DEL MODAL 1 -->
+                    <h5 class="fw-bold text-primary-custom mt-4 mb-3">2. Riesgos Críticos Detectados</h5>
+                    <div class="table-responsive my-3">
+                        <table class="table table-bordered table-striped align-middle small">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>Área de Riesgo</th>
+                                    <th>Implicación Jurídica</th>
+                                    <th>Nivel de Vulnerabilidad</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="fw-bold">Perfilamiento Algorítmico</td>
+                                    <td>Creación de huellas digitales comerciales sin consentimiento informado del tutor legal.</td>
+                                    <td><span class="badge bg-danger">Crítico</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Sesgo en Contenidos</td>
+                                    <td>Exposición automatizada a narrativas discriminatorias mediante sistemas de recomendación.</td>
+                                    <td><span class="badge bg-warning text-dark">Alto</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Suplantación de Identidad</td>
+                                    <td>Vulneración directa al derecho a la propia imagen y el honor consagrado en la CDN.</td>
+                                    <td><span class="badge bg-danger">Crítico</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h5 class="fw-bold text-primary-custom mt-4 mb-3">3. Recomendaciones del Observatorio</h5>
+                    <p class="text-muted">Para mitigar las brechas operacionales en los marcos institucionales, urgimos a las delegaciones ministeriales a adoptar las siguientes medidas vinculantes:</p>
+                    <ul class="text-muted list-group list-group-flush mb-0 ps-0">
+                        <li class="list-group-item d-flex align-items-start px-0 border-0"><i class="fa-solid fa-shield-halved text-primary me-2 mt-1"></i> <strong>Auditorías de impacto obligatorias:</strong> Exigir que cualquier software educativo basado en IA sea auditado de forma independiente antes de su despliegue estatal.</li>
+                        <li class="list-group-item d-flex align-items-start px-0 border-0"><i class="fa-solid fa-shield-halved text-primary me-2 mt-1"></i> <strong>Sistemas de exclusión voluntaria:</strong> Implementar mecanismos donde los datos de navegación de menores no puedan ser indexados para reentrenar modelos fundacionales.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer bg-light p-3">
+                    <button type="button" class="btn btn-secondary btn-sm px-4" data-bs-dismiss="modal">Cerrar Documento</button>
+                    <a href="#" class="btn btn-primary-custom btn-sm px-4"><i class="fa-solid fa-file-pdf me-1"></i> Descargar Dictamen Técnico</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- # MODAL 2: POLÍTICAS PÚBLICAS ESCOLARES -->
+    <div class="modal fade" id="modalNoticia2" tabindex="-1" aria-labelledby="modalNoticia2Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content border-0 shadow-lg rounded-4">
+                <div class="modal-header bg-dark text-white p-4" style="background-color: #0f2240 !important;">
+                    <div>
+                        <span class="badge bg-success text-uppercase tracking-wider mb-2">Evaluación de Políticas Públicas - Abril 2026</span>
+                        <h5 class="modal-title fw-bold" id="modalNoticia2Label">Evaluación de Impacto en Políticas de Reinserción Escolar Secundaria</h5>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4 p-md-5">
+                    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=800" class="img-fluid rounded-3 mb-4 shadow-sm w-100 obj-cover-modal" alt="Educación formal extensa">
+                    
+                    <h5 class="fw-bold text-primary-custom mb-3">1. Justificación del Estudio</h5>
+                    <p class="text-muted">De conformidad con el Artículo 28 de la Convención sobre los Derechos del Niño, el cual consagra la obligatoriedad de la enseñanza secundaria, este comité técnico procedió a auditar los presupuestos de los distritos piloto durante el ciclo fiscal previo.</p>
+                    
+                    <!-- # CITAS DESTACADAS -->
+                    <h5 class="fw-bold text-primary-custom mt-4 mb-3">2. Principales Hallazgos y Correlaciones de Datos</h5>
+                    <blockquote class="blockquote bg-light p-3 border-start border-4 border-success rounded-end my-3">
+                        <p class="mb-0 fs-6 text-dark fw-medium">"Los municipios que descentralizaron el presupuesto de becas directas y lo redirigieron a subsidios de transporte y comedores escolares integrales mostraron una reducción sostenida del 14.2% en los índices de deserción estructural."</p>
+                    </blockquote>
+                    
+                    <!-- # TABLA INTERNA DEL MODAL 2 -->
+                    <h5 class="fw-bold text-primary-custom mt-4 mb-3">3. Análisis Comparativo por Líneas de Inversión</h5>
+                    <div class="table-responsive my-3">
+                        <table class="table table-sm table-striped table-hover align-middle">
+                            <thead class="table-secondary text-primary-custom">
+                                <tr>
+                                    <th>Estrategia Presupuestaria</th>
+                                    <th>Costo de Retención por Menor</th>
+                                    <th>Efectividad Medida (24 meses)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Transferencias Condicionadas Monetarias</td>
+                                    <td>Alto margen operativo</td>
+                                    <td class="text-success fw-bold"><i class="fa-solid fa-arrow-trend-up"></i> 65% Eficacia</td>
+                                </tr>
+                                <tr>
+                                    <td>Acompañamiento Psicopedagógico Comunitario</td>
+                                    <td>Moderado</td>
+                                    <td class="text-success fw-bold"><i class="fa-solid fa-arrow-trend-up"></i> 82% Eficacia</td>
+                                </tr>
+                                <tr>
+                                    <td>Infraestructura Escolar y Conectividad Rural</td>
+                                    <td>Inversión inicial alta</td>
+                                    <td class="text-success fw-bold"><i class="fa-solid fa-arrow-trend-up"></i> 74% Eficacia</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h5 class="fw-bold text-primary-custom mt-4 mb-3">4. Conclusión Técnico</h5>
+                    <p class="text-muted mb-0">La mera transferencia de efectivo resulta insuficiente si no va acompañada de entornos institucionales de apoyo psicopedagógico. Se recomienda la unificación de las bases de datos escolares con las de los servicios locales de protección de la niñez para emitir alertas tempranas avanzadas.</p>
+                </div>
+                <div class="modal-footer bg-light p-3">
+                    <button type="button" class="btn btn-secondary btn-sm px-4" data-bs-dismiss="modal">Cerrar Documento</button>
+                    <a href="#" class="btn btn-primary-custom btn-sm px-4"><i class="fa-solid fa-file-pdf me-1"></i> Descargar Reporte Escolar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- # SCRIPTS DE COMPLEMENTO (JAVASCRIPT / BOOTSTRAP) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
